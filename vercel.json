@@ -1,5 +1,6 @@
 {
   "version": 2,
+  "name": "freefire-api",  // Changed name
   "builds": [
     {
       "src": "app.py",
